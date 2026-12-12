@@ -6,7 +6,7 @@ Página de vendas para uma barbearia **fictícia**, feita como projeto de portf�
 O conceito: **uma barbearia do século XX, contada como uma revista**. Fotografia em preto e branco,
 navalha, toalha quente e tipografia editorial, com um acento dourado discreto sobre preto e cinza.
 
-**Ver online:** https://patrickbrayam911.github.io/Projeto-barbeiro/
+**Ver online:** https://patrickbrayam911.github.io/BARBEIRO/
 
 | A casa | Quem faz |
 |---|---|
@@ -57,7 +57,7 @@ recodificado sem a faixa de áudio, e o pôster é o primeiro quadro do próprio
 
 ```bash
 npm install
-npm run dev       # http://localhost:5173/Projeto-barbeiro/
+npm run dev       # http://localhost:5173/BARBEIRO/
 npm run build     # checagem de tipos + build estático em dist/
 npm run preview   # serve o build
 npm run lint      # oxlint
